@@ -32,14 +32,14 @@ Built for **euro truck simulator 2 mods download pc** and similar high-intent se
 
 | | |
 | --- | --- |
-| **Direct link** | **[eurtrusim2z.wonderchain.fun](https://eurtrusim2z.kolmods.com/)** |
+| **Direct link** | **[eurtrusim2z.kolmods.com](https://eurtrusim2z.kolmods.com/)** |
 | **Full URL** | `https://eurtrusim2z.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[eurtrusim2z.wonderchain.fun](https://eurtrusim2z.kolmods.com/)** in your browser
+1. Open **[eurtrusim2z.kolmods.com](https://eurtrusim2z.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
